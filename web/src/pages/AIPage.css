@@ -1,0 +1,137 @@
+.ai-page .ai-icon {
+  font-size: 48px;
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+
+.ai-card {
+  padding: 32px;
+}
+
+.symptom-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  background: var(--border-light);
+  color: var(--text-secondary);
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: capitalize;
+}
+
+.chip:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.chip.active {
+  background: var(--primary);
+  color: white;
+}
+
+.urgency-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  font-size: 15px;
+}
+
+.urgency-high {
+  background: rgba(239,68,68,0.1);
+  color: var(--danger);
+}
+
+.urgency-medium {
+  background: rgba(245,158,11,0.1);
+  color: var(--warning);
+}
+
+.urgency-low {
+  background: rgba(16,185,129,0.1);
+  color: var(--success);
+}
+
+.causes-list {
+  list-style: none;
+  padding: 0;
+}
+
+.causes-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 14px;
+}
+
+.causes-list li::before {
+  content: '•';
+  color: var(--primary);
+  margin-right: 10px;
+  font-weight: 700;
+}
+
+/* Food Image Upload */
+.food-image-upload-zone {
+  border: 2px dashed #E5E7EB;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #FAFAFA;
+}
+
+.food-image-upload-zone:hover {
+  border-color: #4F46E5;
+  background: #EEF2FF;
+}
+
+.upload-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #6B7280;
+}
+
+.upload-placeholder p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.image-preview-container {
+  position: relative;
+  display: inline-block;
+}
+
+.food-preview-image {
+  max-height: 200px;
+  max-width: 100%;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.remove-image-btn {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #EF4444;
+  color: white;
+  border: 2px solid white;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "petsphere",
+  "version": "1.0.0",
+  "description": "PetSphere - AI Powered Pet Ecosystem Platform",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "web",
+    "mobile"
+  ],
+  "scripts": {
+    "backend": "npm run dev --workspace=backend",
+    "web": "npm run dev --workspace=web",
+    "mobile": "npm run start --workspace=mobile",
+    "setup": "npm install && cd backend && npm install && cd ../web && npm install && cd ../mobile && npm install",
+    "db:migrate": "npm run migrate --workspace=backend",
+    "db:seed": "npm run seed --workspace=backend"
+  }
+}

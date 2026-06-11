@@ -1,0 +1,65 @@
+.pincode-validator {
+  margin-bottom: 16px;
+}
+
+.pincode-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.pincode-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.pincode-input {
+  width: 100%;
+  padding: 12px 40px 12px 14px;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 10px;
+  font-size: 16px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.pincode-input:focus {
+  outline: none;
+  border-color: #4F46E5;
+}
+
+.pincode-status {
+  position: absolute;
+  right: 12px;
+}
+
+.status-success { color: #10B981; font-size: 18px; }
+.status-error { color: #EF4444; font-size: 18px; }
+
+.pincode-result {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.pincode-result.success {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.pincode-result.error {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+.delivery-est {
+  font-weight: 600;
+}
